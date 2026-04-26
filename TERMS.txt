@@ -1,0 +1,20 @@
+CLACKIFY SOFTWARE LICENSE AGREEMENT
+
+By installing and using Clackify, you agree to the following terms and conditions:
+
+1. LICENSE GRANT
+Clackify is provided as an open-source tool. You are granted a non-exclusive license to use, modify, and distribute the software under the terms of its open-source license.
+
+2. SOUND CONTENT
+Sound effects downloaded via the Sound Hub are subject to the licenses provided by Freesound.org (typically Creative Commons). You agree to respect these licenses and provide attribution where required.
+
+3. PRIVACY
+Clackify does not collect or transmit your personal data. All typing activity is processed locally on your machine. Mic detection for auto-mute is performed locally and no audio is recorded or transmitted.
+
+4. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. THE DEVELOPERS ARE NOT LIABLE FOR ANY DAMAGES ARISING FROM THE USE OF THIS SOFTWARE.
+
+5. FEEDBACK
+We welcome feedback and contributions via our official channels.
+
+Copyright (c) 2026 Clackify Project.
